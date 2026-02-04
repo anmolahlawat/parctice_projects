@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px ;
+
+
+}
+body{
+    background-color: paleturquoise;
+   
+    
+}
+
+.btn{
+    border: 1px solid blueviolet;
+    color: white;
+    background-color: blueviolet;
+    /* border-radius: 999px; */
+}
